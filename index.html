@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rainfed Agriculture — End Term Examination</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="page-bg"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-emblem">✦</div>
+    <div class="header-text">
+      <p class="header-dept">Department of Agronomy &amp; Soil Science · Faculty of Agriculture</p>
+      <h1 class="header-title">Rainfed Agriculture</h1>
+      <p class="header-sub">End-Term Examination · Course Code: AGR-401</p>
+    </div>
+    <div class="header-meta">
+      <span>Max. Marks: 100</span>
+      <span>Time: 3 Hours</span>
+    </div>
+  </div>
+</header>
+
+<main class="main-wrap">
+
+  <!-- SET TABS -->
+  <div class="set-tabs">
+    <button class="set-tab active" data-set="A" onclick="switchSet('A')">
+      <span class="tab-label">Set A</span>
+      <span class="tab-sub">30 MCQs + 5 Long Qs</span>
+    </button>
+    <button class="set-tab" data-set="B" onclick="switchSet('B')">
+      <span class="tab-label">Set B</span>
+      <span class="tab-sub">30 MCQs + 5 Long Qs</span>
+    </button>
+  </div>
+
+  <!-- INSTRUCTIONS -->
+  <div class="instructions">
+    <span class="inst-icon">📋</span>
+    <p><strong>Instructions:</strong> Section A: 30 MCQs × 1 mark = 30 marks. Section B: 5 Long Questions × 14 marks = 70 marks. Total: 100 marks. Use the <em>Show Answer Key</em> button to reveal answers for evaluation.</p>
+  </div>
+
+  <!-- ANSWER KEY TOGGLE -->
+  <div class="answer-toggle-row">
+    <button class="answer-toggle-btn" id="answerToggleBtn" onclick="toggleAllAnswers()">
+      <span id="toggleBtnText">👁 Show Answer Key</span>
+    </button>
+    <span class="answer-toggle-hint">For evaluator use only</span>
+  </div>
+
+  <!-- ============================================================ -->
+  <!--                         SET A                                -->
+  <!-- ============================================================ -->
+  <div id="setA" class="set-content active">
+
+    <!-- SECTION A -->
+    <div class="section-divider">
+      <div class="section-line"></div>
+      <div class="section-badge">Section A — Multiple Choice Questions</div>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-note">Each question carries <strong>1 mark</strong>. Choose the most appropriate answer.</p>
+
+    <div class="mcq-grid" id="mcqGridA"></div>
+
+    <!-- SECTION B -->
+    <div class="section-divider" style="margin-top:3.5rem">
+      <div class="section-line"></div>
+      <div class="section-badge">Section B — Long Answer Questions</div>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-note">Each question carries <strong>14 marks</strong>. Attempt all five questions.</p>
+
+    <div class="lq-list" id="lqListA"></div>
+
+  </div><!-- end setA -->
+
+  <!-- ============================================================ -->
+  <!--                         SET B                                -->
+  <!-- ============================================================ -->
+  <div id="setB" class="set-content">
+
+    <div class="section-divider">
+      <div class="section-line"></div>
+      <div class="section-badge">Section A — Multiple Choice Questions</div>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-note">Each question carries <strong>1 mark</strong>. Choose the most appropriate answer.</p>
+
+    <div class="mcq-grid" id="mcqGridB"></div>
+
+    <div class="section-divider" style="margin-top:3.5rem">
+      <div class="section-line"></div>
+      <div class="section-badge">Section B — Long Answer Questions</div>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-note">Each question carries <strong>14 marks</strong>. Attempt all five questions.</p>
+
+    <div class="lq-list" id="lqListB"></div>
+
+  </div><!-- end setB -->
+
+</main>
+
+<footer class="site-footer">
+  <p>Rainfed Agriculture · AGR-401 · End-Term Examination</p>
+  <p>— <em>All the best</em> —</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
